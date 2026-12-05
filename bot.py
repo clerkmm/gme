@@ -4,7 +4,7 @@ import hmac
 import json
 import logging
 import os
-import queuen
+import queue
 import random
 import threading
 import time

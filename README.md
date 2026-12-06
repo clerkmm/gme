@@ -52,3 +52,7 @@ Never upload your real token.
 ## Run on your own computer
     pip install -r requirements.txt
     BOT_TOKEN=your-token python bot.py
+
+## Premium emoji
+Needs Telegram Premium on the bot owner's account. Put one or more emoji set names
+(the end of t.me/addemoji/NAME) in the Render variable `EMOJI_SETS`, separated by commas.
